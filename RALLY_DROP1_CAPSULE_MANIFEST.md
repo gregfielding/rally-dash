@@ -10,6 +10,19 @@
 
 Legend: ✅ locked (user-approved verbatim) · ◇ bench (strong, awaiting thumbs-up)
 
+**BRAND FRAME (Jenna, 2026-09-09):** Rally is a **female fan culture**, not a collection of products passing a feminist thesis exam. The BRAND sets the meaning; individual products get to be clever, silly, sexy, outrageous, or team-specific inside that universe. Gates below apply at full strength to **heroes and the face of the brand** (campaigns, homepage, ads); catalog items get graded, not executed.
+
+**CREATIVE GATES:**
+- **Gate 1 — agency test (2026-07-08):** *Is the joke funny because she is saying it, or because a man is imagining her saying it?* Strong second reading → not a hero; rewrite or bench.
+- **Gate 2 — catalog score (2026-07-08, 4/5 for a drop):** Would I wear it? · Would I send it to a friend? · Would another fan recognize something in it? · Does it sound like Rally? · Does it still work after the first laugh?
+- **Gate 3 — sports-first test (Jenna, 2026-09-09, governs all cheeky/flirty lines):** *The joke must still be a good sports joke if the sexual element is removed. Sports first; sexy second.*
+- **Writing instruction:** specific woman > generic female voice — new lines start from an observed, specific behavior, not "what would a funny female fan say." (Corollary from the hero pass: the specific joke beats the persona label — MY PARLAY HIT... over PARLAY QUEEN.)
+
+**LAUNCH HERO PASS (Jenna, 2026-09-09 — the face of Drop 1):**
+✅ HEROES: IT'S NOT LUCK. IT'S MY PANTIES. · (RUB FOR LUCK) · ASK ME ABOUT MY RALLY PANTIES. · COMES OFF WHEN WE WIN. · FLUENT IN [SPORT]. · JUST A GIRL WHO KNOWS MORE ABOUT [SPORT] THAN YOU. · DON'T MAKE ME WOMANSPLAIN [SPORT] TO YOU. · I DON'T NEED YOU TO MANSPLAIN. I NEED YOU TO GET ME ANOTHER BEER. · MY PARLAY HIT, SO THIS SHIRT WAS FREE. · DRINKS ON YOU AFTER THE GAME. · team/city test products (Pillows singulars)
+⛔ NOT LAUNCH HEROES (stay in catalog / later test, never the face): HOT GIRLS KNOW BALL. (fails Gate 3 as a hero — subject is "hot girls," not sports) · BASEBALL BADDIE. · PARLAY QUEEN. · LET'S PRACTICE FOR THE KISS CAM. · I PUT THE FANTASY IN FANTASY FOOTBALL. · the wined-and-dined / hot-dogged lines
+⚠️ LEGAL FLAG on "SOX ADDICT" (Jenna candidate): "SOX" has no standalone meaning — unlike GIANT./PACKER. it fails the Smack singular-word discipline and reads as a team mark. Needs [G]+legal treatment or a rewrite before generation; GIANT PILLOWS. / PACKER PILLOWS. remain inside the framework.
+
 ---
 
 ## Blank assignment matrix (2026-07-05, user-specified)
@@ -121,12 +134,34 @@ Plain city wordmarks in house Helvetica on garment-dye crews (HF07 palette has C
 - Legal guardrails: city name = generic geography (safe); the exposure is trade dress, so never use team fonts, keep colored ink on NEUTRAL garments (not team-pairing garment+ink combos), no sport context on the same garment, no "GO ___" or championship references.
 - Implementation note: team-agnostic like the Rally line — needs a pseudo-team home for the identity key (rally_brand pattern, e.g. per-city entity or city_brand), themeCode=CITY.
 
+## Shelf 7 — "SEX, DRUGS, AND ___." line (format franchise · added 2026-07-08 [G]-directed)
+
+The fill-in-the-blank riff on a public-domain phrase — the third slot does the work. **Format ✅ locked by [G]**; individual lines below are ◇ bench pending [G] pass. House style: Oxford comma, one period, all caps.
+
+**Legal guardrails (same playbook as City line):** third term must be generic — a sport, a state/city + sport, or a game moment. State/city + sport (e.g. COLORADO FOOTBALL) is the defensible city-line pattern: no team names, no mascots, no nicknames (never "BUFFS"), no team fonts, break team color pairings, no registered phrases in the slot. "Sex, drugs and rock 'n' roll" as a phrase is generic/uncopyrightable — the format itself is clean.
+
+37. ✅ SEX, DRUGS, AND COLORADO FOOTBALL. *([G] seed — franchise per state/city × sport)*
+38. ◇ SEX, DRUGS, AND BASEBALL. *(simplest form; franchises across all sports)*
+39. ◇ SEX, DRUGS, AND COLLEGE FOOTBALL.
+40. ◇ SEX, DRUGS, AND EXTRA INNINGS.
+41. ◇ SEX, DRUGS, AND FANTASY FOOTBALL.
+42. ◇ SEX, DRUGS, AND TAILGATES.
+43. ◇ SEX, DRUGS, AND SUNDAY FOOTBALL.
+44. ◇ SEX, DRUGS, AND THE FOURTH QUARTER.
+45. ◇ SEX, DRUGS, AND OVERTIME.
+46. ◇ SEX, DRUGS, AND MY PARLAY. *(bridges the betting arc)*
+47. ◇ SEX, DRUGS, AND WALK-OFFS.
+
+**Placement:** tanks (both) + crew for the state/city variants; strongest candidates also panty (After Dark energy). **themeCode proposal:** `SEX_DRUGS` (own shelf collection; storefront title TBD [G] — candidates: "Sex, Drugs & Sports" / "The Vices Line"), or fold into AFTER_DARK if it shouldn't earn its own nav slot yet. Filename family token + 8-char SKU segment to be collision-checked at generation time.
+
+**⚠️ Marketing note:** organic social is fine, but Meta/TikTok **paid ads** policies flag drug references — this line may be excluded from ad creative (organic + on-site only). Worth deciding before it anchors a campaign.
+
 ---
 
 ## Counts vs. targets
 
 - Main line target 24+: **19 concepts**, but franchising sport swaps on #1, #2, #13 yields **30+ SKU-level designs**. Target met via franchise.
-- After Dark target 12–24: **9 including Lucky collection** — needs another volley to reach 12+.
+- After Dark target 12–24: **9 including Lucky collection** — needs another volley to reach 12+. Shelf 7 (11 lines, franchisable) closes this gap if [G] locks even half.
 
 ## Next steps
 

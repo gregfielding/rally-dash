@@ -29,14 +29,14 @@ export const BLANK_PRODUCT_IMAGE_GENERATION_KEYS: readonly RpBlankProductImageGe
 
 /**
  * Side(s) the design prints on per blank — mirrors `designPrintSides` in
- * functions/lib/pipelineReadiness.js. Front-print apparel gets a designed FRONT
- * flat; back-print panty/thong keep the designed BACK. No client readiness
- * registry exists, so this small curated map mirrors the server config. Unknown
- * codes default to ["back"] (legacy 8394 behavior).
+ * functions/lib/pipelineReadiness.js. Front-print blanks (apparel + thong) get a
+ * designed FRONT flat; the back-print panty keeps the designed BACK. No client
+ * readiness registry exists, so this small curated map mirrors the server config.
+ * Unknown codes default to ["back"] (legacy 8394 behavior).
  */
 const DESIGN_PRINT_SIDES_BY_STYLE_CODE: Record<string, ("front" | "back")[]> = {
   "8394": ["back"],
-  "8390": ["back"],
+  "8390": ["front"],
   TR3008: ["front"],
   "1822GD": ["front"],
   HF07: ["front"],

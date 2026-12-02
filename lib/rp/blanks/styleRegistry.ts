@@ -48,7 +48,7 @@ export const STYLE_REGISTRY: Record<BlankStyleCode, StyleRegistryEntry> = {
     styleName: "Thong Panty",
     supplierUrl: "https://losangelesapparel.net/collections/women-intimates-panties/products/8390-thong-panty",
     allowedColors: ["Black", "White", "Midnight Navy", "Blue", "Red", "Heather Grey"],
-    defaultPrintSides: "back_only",
+    defaultPrintSides: "front_only",
   },
   "TR3008": {
     supplier: "Los Angeles Apparel",

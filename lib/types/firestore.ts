@@ -174,6 +174,29 @@ export interface RpTaxonomyDisplay {
   accentColor?: string | null;
 }
 
+/** Launch learning dimensions; source of truth is `functions/lib/learningTaxonomy.js`. */
+export type RpTestBucket =
+  | "lucky_ritual"
+  | "knowledge_confidence"
+  | "flirty_cheeky"
+  | "fan_behavior_gameday"
+  | "team_city"
+  | "simple_wearable"
+  | "conversation_starter";
+
+export interface RpLearningDims {
+  testBucket: RpTestBucket;
+  /** 1 = no charge … 5 = maximum; provisional until `cheekCalibrated`. */
+  cheekLevel: 1 | 2 | 3 | 4 | 5;
+  cheekCalibrated?: boolean;
+  creativeStyle: "one_liner" | "two_beat" | "stacked_list" | "franchise" | "one_word" | "parenthetical" | "wordmark" | "initials";
+  /** hero = campaign/homepage-eligible · catalog = sells, never the face · held = not in launch set */
+  heroRole: "hero" | "catalog" | "held";
+  sport?: string | null;
+  designFamily?: string | null;
+  source?: "registry" | "structural_city" | "structural_colorway";
+}
+
 export interface Product {
   id?: string;
   name: string;
@@ -1430,6 +1453,8 @@ export interface RpProduct {
   /** Denormalized from design when product is created (optional). */
   designSeries?: string | null;
   taxonomy?: RpTaxonomyDisplay | null;
+  /** Launch learning dims cached from the design (functions/lib/learningTaxonomy.js). Internal analysis only — never Shopify tags. */
+  learning?: RpLearningDims | null;
 
   category: RpProductCategory;
   baseProductKey: string; // "SFGIANTS_PANTY_1" (style family)
@@ -2903,7 +2928,7 @@ export interface RPBlank {
   defaultModelId?: string | null;
   /**
    * Default placement driver for new products: which garment side(s) are intended for print.
-   * Inferred from `garmentCategory` when unset (e.g. panty/thong → back_only, tank/crewneck → front_only).
+   * Inferred from `garmentCategory` when unset (e.g. panty → back_only, tank/crewneck/thong → front_only).
    * Resolved against design `supportedSides` / artwork assets at generation time.
    */
   defaultPrintSides?: RPBlankDefaultPrintSides | null;
@@ -3365,6 +3390,8 @@ export interface DesignDoc {
    * (1-3 words is typical: "Pillows", "Subway Series", "City 69 Vintage").
    */
   productLabel?: string | null;
+  /** Launch learning dims (functions/lib/learningTaxonomy.js); cached onto spawned products. */
+  learning?: RpLearningDims | null;
   /**
    * Which garment sides this artwork may print on (front / back). Authoritative for generation
    * when set (e.g. batch import derives from which side keys have assets). Firestore field name unchanged.

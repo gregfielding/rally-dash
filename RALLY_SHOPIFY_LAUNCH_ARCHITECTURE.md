@@ -55,17 +55,19 @@ Footer/secondary: Shop by Color, Tanks/Crews/Intimates, About, FAQ.
 2. Matching-set: apparel PDP → intimates from same shelf; intimates PDP → the tank
 3. Same color line (`color:` tag match) — Rally colorway products recommend same-ink city/copy products
 
-## 4. Pricing bands (placeholder until printer costs land — Phase 8 margin sheet finalizes)
+## 4. Pricing — DECIDED [G] 2026-07-06 (margin sheet still pending printer costs, Phase 8)
 
-| Garment | Band | Anchor logic |
-|---|---|---|
-| TR3008 tank | $28–32 | graphic-tank market $26–36; we're premium-attitude, not premium-fabric |
-| 1822GD crop tank | $30–34 | GD fabric story supports +$2 |
-| HF07 crewneck | $52–58 | heavyweight GD fleece; comps $48–68 |
-| 8394 panty | $18–22 | novelty intimates ceiling ~$24 |
-| 8390 thong | $16–20 | |
-| 83001 hot shorts | $26–30 | printed booty short comps $24–34 |
-| Sets (tank + panty) | bundle −10% | AOV play; Shopify native bundles |
+| Garment | PRICE | Original band | Notes |
+|---|---|---|---|
+| TR3008 tank | **$28** | $28–32 | entry anchor |
+| 1822GD crop tank | **$32** | $30–34 | +$4 GD fabric story |
+| HF07 crewneck | **$69** | $52–58 | [G] went above band — premium/cheeky number |
+| 8394 panty | **$25** | $18–22 | [G] went above band |
+| 8390 thong | **$20** | $16–20 | decided ahead of thong line spawn |
+| 83001 hot shorts | $26–30 (band, TBD) | | printed booty short comps $24–34 |
+| Sets (tank + panty) | bundle −10% (planned) | | AOV play; Shopify native bundles |
+
+Live on all 32 synced products as `pricing.basePrice` 2026-07-06. Weights set: tank 140g · crop 160g · crew 650g · panty 40g (estimates — tune when postage is real). New blanks/lines: apply these at spawn.
 
 Free shipping threshold at ~1.8× AOV once AOV is known (goal: push 2-item carts → the cross-sell slots do the work).
 

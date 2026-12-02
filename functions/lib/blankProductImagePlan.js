@@ -58,8 +58,8 @@ function inferEnabledGenerationKeys8394(blank, variant) {
    * Print-side-aware role inference. The blank's `designPrintSides` (from the
    * pipeline-readiness registry) decides which flat side carries the DESIGN vs a
    * clean garment shot:
-   *   - back-print (panty/thong): flat back is designed, flat front is clean → unchanged legacy behavior.
-   *   - front-print (tank/crewneck): flat front is DESIGNED (flat_blended_front).
+   *   - back-print (panty): flat back is designed, flat front is clean → unchanged legacy behavior.
+   *   - front-print (tank/crewneck/thong): flat front is DESIGNED (flat_blended_front).
    * Model keys stay image-driven (non-8394 model roles are skipped downstream by
    * the official model compositor; the VTON product-realism path renders those).
    */

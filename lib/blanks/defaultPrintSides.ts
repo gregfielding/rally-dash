@@ -6,8 +6,8 @@ export function garmentCategoryDefaultPrintSides(
   garmentCategory: RPBlankGarmentCategory | string | null | undefined
 ): RPBlankDefaultPrintSides {
   const c = String(garmentCategory || "").toLowerCase();
-  if (c === "panty" || c === "thong") return "back_only";
-  if (c === "tank" || c === "crewneck") return "front_only";
+  if (c === "panty") return "back_only";
+  if (c === "tank" || c === "crewneck" || c === "thong") return "front_only";
   return "both";
 }
 

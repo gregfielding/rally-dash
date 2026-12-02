@@ -86,3 +86,9 @@ Remaining time (~90+ min). Fun block, but it's the FIRST thing cut if running la
 2. [C] creates `rp_identities/amber` (modern schema, mode `reference_images`, provider `flux_2_multireference`), uploads references with role tags
 3. [C] runs the real identity A/B (Flux 2 multi-ref vs Flux Fill vs Kolors) on 3 products → scale test per handbook → evidence pack for fan-out decision
 4. [C] marketing content → cropped/captioned per the Phase 7 content calendar
+
+## 6. Casting addendum (Jenna, 2026-09-09)
+
+The visual world must present women as fans **because they love sports** — never "hot girl at the game." Casting and shot planning should reflect a range of women: different ages, bodies, styles, sports, and fandom types — the stat nerd, the superstitious one, the bettor, the tailgater, the mom, the diehard, the friend who makes game day more fun.
+
+**Implication [G] must decide:** the one-model/one-day plan covers product photography + one Amber reference set, but it cannot carry the whole visual world above. Options: (a) keep one model for Deliverables 1–2 and add a second casual "fan archetypes" shoot later (friends/real fans, lower production), (b) cast 2–3 women for one longer day (higher cost, full range from day one), (c) launch with one model + UGC/seeding imagery carrying the range until Drop 2. Whichever path: photography direction is fandom-first (mid-cheer, mid-argument, mid-ritual — not posed-pretty-in-merch).

@@ -7,15 +7,15 @@
 
 function garmentCategoryDefaultPrintSides(garmentCategory) {
   const c = String(garmentCategory || "").toLowerCase();
-  if (c === "panty" || c === "thong") return "back_only";
-  if (c === "tank" || c === "crewneck") return "front_only";
+  if (c === "panty") return "back_only";
+  if (c === "tank" || c === "crewneck" || c === "thong") return "front_only";
   return "both";
 }
 
 /** Keep aligned with lib/rp/blanks/styleRegistry.ts STYLE_REGISTRY.defaultPrintSides */
 const STYLE_CODE_DEFAULT_PRINT_SIDES = {
   "8394": "back_only",
-  "8390": "back_only",
+  "8390": "front_only",
   TR3008: "front_only",
   "1822GD": "front_only",
   HF07: "front_only",

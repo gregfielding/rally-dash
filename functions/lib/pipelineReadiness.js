@@ -56,7 +56,8 @@ const PIPELINE_CONFIG_BY_STYLE_CODE = {
     requiresWarp: true,
     requiresMask: true,
     supportedSides: ["front", "back"],
-    designPrintSides: ["back"],
+    /** Thong prints on the front triangle — the back has almost no printable fabric. */
+    designPrintSides: ["front"],
     /**
      * Activated 2026-05-27. The `applyDesignWarp8394` helper is named after
      * 8394 but the math (affine + scale) is generic and config-driven — it
@@ -164,8 +165,8 @@ function styleCodeRequiresWarp(styleCode) {
 
 /**
  * Side(s) the DESIGN is printed on for this blank — drives which official flat
- * role is "designed" vs a clean garment shot. Back-print blanks (panty/thong)
- * get flat_back_designed; front-print apparel (tank/crewneck) gets
+ * role is "designed" vs a clean garment shot. Back-print blanks (panty)
+ * get flat_back_designed; front-print blanks (tank/crewneck/thong) get
  * flat_front_designed. Defaults to ["back"] for unknown codes (legacy 8394
  * behavior) so nothing regresses.
  */
